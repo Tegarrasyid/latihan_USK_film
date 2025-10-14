@@ -16,6 +16,7 @@
     }
     .form-grid{
         display: grid;
+        justify-content: center;
         gap: 10px;
         background: #fff;
         padding: 15px;
@@ -43,6 +44,73 @@
         border: 1px solid #ccc;
         border-radius: 4px;
     }
+    .film-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+    }
+    .film-card {
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        display: flex;
+        flex-direction: column;
+    }
+    .film-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    }
+    .film-card img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+    }
+    .film-info {
+        padding: 15px;
+        flex-grow: 1;
+    }
+    .film-info strong {
+        font-size: 18px;
+        display: block;
+        margin-bottom: 8px;
+        color: #333;
+    }
+    .film-info p {
+        margin: 4px 0;
+        font-size: 14px;
+        color: #555;
+    }
+    .rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    }
+
+    .rating input {
+        display: none;
+    }
+
+    .rating label {
+        font-size: 2rem;
+        color: #ccc;
+        cursor: pointer;
+        transition: color 0.2s;
+    }
+
+    /* Saat dihover */
+    .rating label:hover,
+    .rating label:hover ~ label {
+        color: gold;
+    }
+
+    /* Saat dipilih */
+    .rating input:checked ~ label {
+        color: gold;
+    }
+
     button {
         background: #007bff;
         color: #fff;
@@ -95,6 +163,28 @@
 
     <h2>List Film</h2>
     <div class="film-container">
+        <div class="film-card">
+            <img src="../film1/aset/w.jpeg" alt="Poster">
+            <div class="film-info">
+                <strong></strong>
+                <p><b>Genre:</b> Komedi</p>
+                <p><b>Tahun Terbit:</b> </p>
+                <p><b>Sinopsis:</b> </p>
+                <p><b>Durasi:</b> 103 menit</p>
+
+            </div>
+        </div>
+        <div class="film-card">
+            <img src="../film1/aset/w.jpeg" alt="Poster">
+            <div class="film-info">
+                <strong></strong>
+                <p><b>Genre:</b> Komedi</p>
+                <p><b>Tahun Terbit:</b> </p>
+                <p><b>Sinopsis:</b> </p>
+                <p><b>Durasi:</b> 103 menit</p>
+
+            </div>
+        </div>
         <div class="film-card">
             <img src="../film1/aset/w.jpeg" alt="Poster">
             <div class="film-info">
